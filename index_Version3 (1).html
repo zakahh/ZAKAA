@@ -1,0 +1,141 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>❤️ Hidaya & Zaka ❤️</title>
+  <meta name="description" content="A love page for Hidaya & Zaka with Instagram links." />
+  <style>
+    :root{
+      --bg:#fff0f5;
+      --card:#ffe4ee;
+      --accent:#ffb6c1;
+      --text:#7d2553;
+      --heart:#ff5678;
+      --muted:#b36b95;
+    }
+    body{
+      margin:0;
+      font-family:'Inter', 'Arial', sans-serif;
+      background:var(--bg);
+      color:var(--text);
+      min-height:100vh;
+    }
+    .container{
+      max-width:450px;
+      margin:40px auto;
+      padding:28px 18px;
+      background:var(--card);
+      border-radius:22px;
+      box-shadow:0 4px 24px rgba(255,182,193,0.22);
+      text-align:center;
+      position:relative;
+    }
+    h1{
+      font-size:2.2rem;
+      margin-bottom:8px;
+      color:var(--heart);
+      font-family:'Inter', cursive;
+      letter-spacing:2px;
+    }
+    .hearts{
+      font-size:2.8rem;
+      color:var(--heart);
+      animation:pulse 1.2s infinite alternate;
+      margin-bottom:8px;
+    }
+    @keyframes pulse{
+      0%{transform:scale(1);}
+      100%{transform:scale(1.15);}
+    }
+    .names{
+      font-size:1.3rem;
+      color:var(--accent);
+      margin-bottom:18px;
+      font-weight:bold;
+      letter-spacing:2px;
+    }
+    p{
+      font-size:1.15rem;
+      color:var(--muted);
+      margin-bottom:18px;
+    }
+    .insta-links{
+      display:flex;
+      justify-content:center;
+      gap:26px;
+      margin-bottom:18px;
+    }
+    .insta-card{
+      background:#fff;
+      border-radius:12px;
+      box-shadow:0 1px 6px rgba(255,182,193,0.12);
+      padding:10px 16px;
+      display:flex;
+      flex-direction:column;
+      align-items:center;
+      transition:box-shadow 0.2s;
+    }
+    .insta-card:hover{
+      box-shadow:0 4px 16px rgba(255,182,193,0.24);
+    }
+    .insta-logo{
+      font-size:1.9rem;
+      margin-bottom:4px;
+      color:#E4405F;
+    }
+    .insta-name{
+      font-size:1rem;
+      color:var(--text);
+      font-weight:bold;
+      text-decoration:none;
+    }
+    .love-note{
+      background:var(--accent);
+      color:#fff;
+      border-radius:14px;
+      padding:12px;
+      margin-bottom:18px;
+      font-size:1.19rem;
+      box-shadow:0 2px 12px rgba(255,182,193,0.18);
+    }
+    footer{
+      color:var(--muted);
+      margin-top:20px;
+      font-size:1rem;
+    }
+  </style>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@700&display=swap" rel="stylesheet">
+</head>
+<body>
+  <div class="container">
+    <div class="hearts">💖💞</div>
+    <h1>Hidaya & Zaka</h1>
+    <div class="names">Zaka loves Hidaya</div>
+    <div class="love-note">
+      To my lovely girlfriend <span style="font-size:1.2em">Hidaya</span> <br>
+      You are the light of my life and the best thing that ever happened to me.<br>
+      I love you with all my heart and wish you endless happiness.<br>
+      <span style="color:var(--heart);font-size:1.3em">❤️</span>
+    </div>
+    <div class="insta-links">
+      <div class="insta-card">
+        <div class="insta-logo">📸</div>
+        <a href="https://www.instagram.com/hed_ayaaa?igsh=MTZxODYyc2l3aWt2Zg==" target="_blank" class="insta-name">Hidaya's Instagram</a>
+      </div>
+      <div class="insta-card">
+        <div class="insta-logo">📸</div>
+        <a href="https://www.instagram.com/zaka__h?igsh=NTdhNXN0eTJteDJm" target="_blank" class="insta-name">Zaka's Instagram</a>
+      </div>
+    </div>
+    <p>This page is a small token of my big love for Hidaya.<br>
+    May life always bring us together in love and happiness.</p>
+    <footer>
+      © <span id="year"></span> Zaka & Hidaya 💕
+    </footer>
+  </div>
+  <script>
+    document.getElementById('year').textContent = new Date().getFullYear();
+  </script>
+</body>
+</html>
